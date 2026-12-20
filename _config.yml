@@ -39,6 +39,10 @@ tagline:               >
 # A list of keywords for your blog
 keywords:              [biochemistry,natural products,bioinformatics,genetics,genomics]
 
+# Use the firefly for browser tabs, search results and home screen shortcuts.
+favicon:               /assets/icons/icon-192x192.png
+apple_touch_icon:      /assets/icons/icon-192x192.png
+
 # A (square) logo for your site.
 # If provided, it will be shown at the top of the sidebar.
 # It also used by the `jekyll-seo-tag` plugin.
