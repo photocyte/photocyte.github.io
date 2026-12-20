@@ -4,6 +4,10 @@ title: Media & Press
 menu: true
 order: 13
 ---
+December 2026. Dream Biology Award 2026 goes to a project exploring the mysteries of bioluminescent marine animals. [https://dreambiologyaward.org/news/dream-biology-award-2026-goes-to-a-project-exploring-the-mysteries-of-bioluminescent-marine-animals](https://dreambiologyaward.org/news/dream-biology-award-2026-goes-to-a-project-exploring-the-mysteries-of-bioluminescent-marine-animals) (accessed 2026-12-05)
+
+December 2026. Tim Fallon wins the inaugural Dream Biology Award. [https://www.uochb.cz/en/news/842/tim-fallon-wins-the-inaugural-dream-biology-award](https://www.uochb.cz/en/news/842/tim-fallon-wins-the-inaugural-dream-biology-award) (accessed 2026-12-04)
+
 August 2024. Biochemie: Riesenproteine produzieren Algengifte [Biochemistry: Giant proteins produce algae toxins] [https://www.spektrum.de/news/fischsterben-riesenproteine-produzieren-algengifte/2227752](https://www.spektrum.de/news/fischsterben-riesenproteine-produzieren-algengifte/2227752)
 
 August 2024. Scientists find largest protein ever in tiny toxic algae. [https://www.fiercebiotech.com/research/largest-known-protein-has-been-discovered-algae-and-its-machine-makes-poison](https://www.fiercebiotech.com/research/largest-known-protein-has-been-discovered-algae-and-its-machine-makes-poison) (accessed 2024-08-12)
